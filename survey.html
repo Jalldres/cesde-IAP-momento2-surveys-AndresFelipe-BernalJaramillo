@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="handcoded">
+    <title>Sistema de Encuestas - Crear Encuesta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Encuestas CESDE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="survey.html">Crear encuesta</a></li>
+                 <li><a href="contact-us.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="survey-container">
+            <h2>Formulario de Encuesta</h2>
+            <form action="#" method="POST">
+                
+                <fieldset>
+                    <legend>1. ¿Qué etiqueta se usa para el contenido principal de una página?</legend>
+                    <label for="p1_o1">
+                        <input type="radio" id="p1_o1" name="pregunta1" value="div" required> &lt;div&gt;
+                    </label>
+                    <label for="p1_o2">
+                        <input type="radio" id="p1_o2" name="pregunta1" value="main"> &lt;main&gt;
+                    </label>
+                    <label for="p1_o3">
+                        <input type="radio" id="p1_o3" name="pregunta1" value="section"> &lt;section&gt;
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. ¿Cuál es la función principal de Git?</legend>
+                    <label for="p2_o1">
+                        <input type="radio" id="p2_o1" name="pregunta2" value="estilos" required> Aplicar estilos CSS
+                    </label>
+                    <label for="p2_o2">
+                        <input type="radio" id="p2_o2" name="pregunta2" value="versionamiento"> Control de versiones
+                    </label>
+                    <label for="p2_o3">
+                        <input type="radio" id="p2_o3" name="pregunta2" value="base_datos"> Gestionar bases de datos
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. En CSS, ¿qué propiedad cambia el color del texto?</legend>
+                    <label for="p3_o1">
+                        <input type="radio" id="p3_o1" name="pregunta3" value="background" required> background-color
+                    </label>
+                    <label for="p3_o2">
+                        <input type="radio" id="p3_o2" name="pregunta3" value="text"> font-style
+                    </label>
+                    <label for="p3_o3">
+                        <input type="radio" id="p3_o3" name="pregunta3" value="color"> color
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. ¿Qué comando de Git se usa para subir cambios al repositorio remoto?</legend>
+                    <label for="p4_o1">
+                        <input type="radio" id="p4_o1" name="pregunta4" value="commit" required> git commit
+                    </label>
+                    <label for="p4_o2">
+                        <input type="radio" id="p4_o2" name="pregunta4" value="push"> git push
+                    </label>
+                    <label for="p4_o3">
+                        <input type="radio" id="p4_o3" name="pregunta4" value="pull"> git pull
+                    </label>
+                </fieldset>
+
+                <button type="submit" class="btn">Enviar Encuesta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Estudiante:</strong> Andres Felipe Bernal Jaramillo</p>
+        <p><strong>Año:</strong> 2026</p>
+        <p><strong>Curso:</strong> Desarrollo de Software</p>
+        <p>Proyecto académico sin framework 2026 Momento 2</p>
+    </footer>
+</body>
+</html>
