@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Encuestas - Contáctanos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Encuestas CESDE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="survey.html">Crear encuesta</a></li>
+                <li><a href="contact-us.html">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article class="contact-wrapper">
+            <section class="contact-form-section">
+                <h2>Formulario de Contacto</h2>
+                <form action="#" method="POST">
+                    
+                    <fieldset>
+                        <legend>Datos Personales</legend>
+                        <label for="full-name">Nombre Completo (Obligatorio):</label>
+                        <input type="text" id="full-name" name="nombre" placeholder="Ej. Andres Bernal" required>
+
+                        <label for="user-email">Correo Electrónico (Obligatorio):</label>
+                        <input type="email" id="user-email" name="email" placeholder="juan@ejemplo.com" required>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Preferencias de Comunicación</legend>
+                        <p>¿Cómo prefieres que te contactemos?</p>
+                        <label for="contact-email">
+                            <input type="radio" id="contact-email" name="pref_contacto" value="email" checked> Email
+                        </label>
+                        <label for="contact-phone">
+                            <input type="radio" id="contact-phone" name="pref_contacto" value="telefono"> Teléfono
+                        </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Intereses</legend>
+                        <p>Selecciona los temas de tu interés:</p>
+                        <label for="interest-html">
+                            <input type="checkbox" id="interest-html" name="intereses" value="html"> HTML5 Semántico
+                        </label>
+                        <label for="interest-css">
+                            <input type="checkbox" id="interest-css" name="intereses" value="css"> CSS3 Moderno
+                        </label>
+                        <label for="interest-git">
+                            <input type="checkbox" id="interest-git" name="intereses" value="git"> Git y GitHub
+                        </label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Información Adicional</legend>
+                        <label for="reason-select">Motivo de contacto:</label>
+                        <select id="reason-select" name="motivo">
+                            <option value="otros">Soporte</option>    
+                            <option value="otros">Otros</option>
+                        </select>
+
+                        <label for="message-area">Tu mensaje:</label>
+                        <textarea id="message-area" name="mensaje" rows="5" placeholder="Escribe aquí tus dudas o comentarios..."></textarea>
+                    </fieldset>
+
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p><strong>Estudiante:</strong> Andres Felipe Bernal Jaramillo</p>
+        <p><strong>Año:</strong> 2026</p>
+        <p><strong>Curso:</strong> Desarrollo de Software</p>
+        <p>Proyecto académico sin framework 2026 Momento 2</p>
+    </footer>
+</body>
+</html>
